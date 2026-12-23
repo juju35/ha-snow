@@ -12,6 +12,10 @@
 
 <p align="center"><img src="https://raw.githubusercontent.com/juju35/ha-snow/main/custom_components/snow/brand/icon.png" alt="Snow" width="120"></p>
 
+<p align="center">
+  <a href="https://meteofrance.com"><img src="https://raw.githubusercontent.com/juju35/ha-snow/main/images/meteo_france.png" alt="Météo-France" height="48"></a>
+</p>
+
 Home Assistant integration for the **avalanche risk and the snow** of a French massif, from the daily bulletin of Météo-France. With a **Lovelace card** that draws the risk on a cross-section of the mountain, with the dangerous slopes, the snow depth and the fresh snow.
 
 It helps to prepare an outing; it does not replace the official bulletin.
@@ -20,8 +24,8 @@ It helps to prepare an outing; it does not replace the official bulletin.
 
 | Card | Type | What it shows |
 |---|---|---|
-| [Snow](#screenshots) | `custom:snow-card` | The mountain with the risk by altitude, the snow depth north and south, the slopes to avoid, the fresh snow day by day. A tap opens the bulletin. |
-| [Snow mini](#mini-card) | `custom:snow-mini-card` | The risk on the banner and where it applies under it, with a zoom to the full card. |
+| [Snow](#snow) | `custom:snow-card` | The mountain with the risk by altitude, the snow depth north and south, the slopes to avoid, the fresh snow day by day. A tap opens the bulletin. |
+| [Snow mini](#snow-mini) | `custom:snow-mini-card` | The risk on the banner and where it applies under it, with a zoom to the full card. |
 
 | Card | Mini card |
 |---|---|
@@ -29,14 +33,25 @@ It helps to prepare an outing; it does not replace the official bulletin.
 
 ## Features
 
-- **Risk by altitude**, on the European scale from 1 to 5, and the days after
-- **Dangerous slopes** on a compass rose
-- **Snow depth** at each altitude, north and south, and where the continuous snow begins
-- **Fresh snow** of the last days and of the next ones
-- **The bulletin**: triggering by a skier, natural avalanches, quality and stability of the snow, wind
+- **Risk by altitude**, on the European scale from 1 to 5, and the days after, as sensors for your automations
+- **Fresh snow** of the last days and of the next ones, and the altitude where the continuous snow begins
 - The 35 massifs of the Alps, the Pyrenees and Corsica; one entry per massif
 - Out of season, the card says so and the sensors are unknown
 - Set up from the interface, 22 languages
+
+### Snow
+
+- A cross-section of the mountain in the colours of the risk, below and above the altitude where it changes
+- **Snow depth** at each altitude, on the north and on the south slopes
+- **Dangerous slopes** on a compass rose
+- **Fresh snow**, day by day
+- A tap opens **the bulletin**: triggering by a skier, natural avalanches, quality and stability of the snow, wind
+- Illustrated header, by day or by night with a dark theme, where it snows when it has snowed in the massif; `prefers-reduced-motion` honoured
+
+### Snow mini
+
+- The risk on the banner, and where it applies under it
+- A button opens the full card
 
 ## Prerequisites
 
@@ -198,6 +213,7 @@ With `prefers-reduced-motion`, everything stays still.
 - **An expired bulletin is never shown**: past its validity, or when it is missing in winter, the sensors are unknown and the card says so
 - **Fresh snow** is estimated at one altitude, given under the bars; two numbers are the least and the most
 - The key is kept in Home Assistant, sent only to Météo-France, and left out of the diagnostics. A key that is refused asks for a new one
+- Data: [Météo-France](https://meteofrance.com/), avalanche bulletins (BRA), under the French Open Licence (Etalab). This project is not affiliated with it. The massif of the screenshots is fictional.
 
 To debug:
 
@@ -254,10 +270,6 @@ The integration and the card follow the language of Home Assistant. Currently su
 | Ελληνικά | `el` |
 
 Contributions for additional languages are welcome!
-
-## Credits
-
-Data: [Météo-France](https://meteofrance.com/), avalanche bulletins (BRA), under the French Open Licence (Etalab). This project is not affiliated with it. The massif of the screenshots is fictional.
 
 ## License
 
