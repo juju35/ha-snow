@@ -61,6 +61,7 @@ FRESH = [
 
 BULLETIN = {
     "season": True,
+    "current": True,
     "message": "",
     "issued": "2026-12-22T16:00:00+01:00",
     "valid_until": "2026-12-23T18:00:00+01:00",
@@ -97,7 +98,7 @@ SCENARIOS = {
         "fresh": {"altitude": 1800, "days": [{"date": d, "min": 0, "max": 0} for d, *_ in FRESH]},
         "snow": {"north": 1500, "south": 1900, "levels": [[1500, 3, 0], [2000, 15, 5], [2500, 20, 10]]},
     },
-    "off": {"season": False, "message": "See you at the beginning of November."},
+    "off": {"season": False, "current": False, "message": "See you at the beginning of November."},
 }
 
 

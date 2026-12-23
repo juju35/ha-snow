@@ -79,7 +79,7 @@ Or manually:
 
 | Entity | State | Attributes |
 |---|---|---|
-| Avalanche risk | 1 to 5, the highest of the massif | `low`, `high`, `altitude`, `slopes`, `issued`, and the rest of the bulletin |
+| Avalanche risk | 1 to 5, the highest of the massif | `low`, `high` (and `low_later`, `high_later` when the risk changes during the day), `altitude`, `slopes`, `issued`, and the rest of the bulletin |
 | Avalanche risk, next days | 1 to 5 | `date`, `comment` |
 | Fresh snow | cm in the last 24 h, the most expected | `min`, `date`, `altitude` |
 | Continuous snow, north slopes | m, the altitude where it begins | |
@@ -194,6 +194,8 @@ With `prefers-reduced-motion`, everything stays still.
 
 - The bulletin comes out once a day around 4 p.m., from November to spring. It is asked for every hour, every 12 hours out of season
 - **The risk is an estimate for a whole massif**, on the day of the bulletin: a slope can be more dangerous than what it says. Read [the official bulletin](https://meteofrance.com/meteo-montagne), and learn from professionals
+- When the risk rises during the day, both are drawn (« 2→3 ») and the mountain takes the colour of the higher one. A higher risk whose place is not given holds for the whole massif
+- **An expired bulletin is never shown**: past its validity, or when it is missing in winter, the sensors are unknown and the card says so
 - **Fresh snow** is estimated at one altitude, given under the bars; two numbers are the least and the most
 - The key is kept in Home Assistant, sent only to Météo-France, and left out of the diagnostics. A key that is refused asks for a new one
 

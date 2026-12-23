@@ -11,6 +11,7 @@ from homeassistant.core import HomeAssistant
 from homeassistant.exceptions import ConfigEntryAuthFailed
 from homeassistant.helpers.aiohttp_client import async_get_clientsession
 from homeassistant.helpers.update_coordinator import DataUpdateCoordinator, UpdateFailed
+from homeassistant.util import dt as dt_util
 
 from .api import ApiError, AuthError, BraApi
 from .const import CONF_MASSIF, DOMAIN, OFF_SEASON_INTERVAL, UPDATE_INTERVAL
@@ -31,7 +32,7 @@ class SnowCoordinator(DataUpdateCoordinator[dict[str, Any]]):
 
     async def _async_update_data(self) -> dict[str, Any]:
         try:
-            data = await self.api.async_bulletin(self.config_entry.data[CONF_MASSIF])
+            data = await self.api.async_bulletin(self.config_entry.data[CONF_MASSIF], dt_util.now())
         except AuthError as err:
             raise ConfigEntryAuthFailed(str(err)) from err
         except ApiError as err:

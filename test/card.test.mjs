@@ -36,6 +36,8 @@ function load() {
   return { context, registry };
 }
 
+// The morning of the bulletin.
+Date.now = () => Date.parse('2026-12-23T08:00:00Z');
 const BULLETIN = {
   season: true,
   issued: '2026-12-22T16:00:00+01:00',
@@ -181,6 +183,25 @@ test('one risk for the whole mountain, a risk that is not given', () => {
   assert.match(html(render(hass({ risk: 1, low: 1, high: null, altitude: null }))), /banner ok.*aria-label="Low risk"/s);
   const h = html(render(hass({ risk: null, low: null, high: null, altitude: null, next: {} })));
   assert.match(h, /banner na.*Risk \? of 5/s);
+});
+
+test('a risk that rises during the day is drawn at its highest', () => {
+  const h = html(render(hass({ low: 2, low_later: 3, high: null, altitude: null })));
+  assert.match(h, /fill="#1d1d1d">2→3</);
+  assert.match(h, /<g clip-path="url\(#mtn\)"><rect y="0\.0"[^>]*fill="#ff9a1f"/);
+  assert.match(html(render(hass({ low: 1, low_later: 2, high: 2, high_later: 3 }))), /risk above 2,200 m, 1→2 below"/);
+  // Higher below than above in the afternoon: not said to be above.
+  assert.match(html(render(hass({ low: 1, low_later: 3, high: 2 }))), /aria-label="Considerable risk"/);
+});
+
+test('an expired or missing bulletin shows no risk', () => {
+  for (const more of [{ valid_until: '2026-12-23T08:59:00+01:00' }, { season: true, current: false, risk: null, valid_until: null }]) {
+    const card = render(hass(more));
+    card._act('open', 'bulletin');
+    assert.match(html(card), /banner na".*No current bulletin.*href="https:\/\/meteofrance/s);
+    assert.doesNotMatch(html(card), /class="mt"|Risk 3|Off season/);
+    assert.doesNotMatch(html(render(hass(more), { type: 'snow-mini-card' })), /class="mi/);
+  }
 });
 
 test('high and very high are red', () => {

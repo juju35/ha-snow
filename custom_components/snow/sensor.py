@@ -24,7 +24,7 @@ from .entity import SnowEntity
 
 @dataclass(frozen=True, kw_only=True)
 class SnowSensorDescription(SensorEntityDescription):
-    """A number of the bulletin, None out of season."""
+    """A number of the bulletin, None without a current bulletin."""
 
     value: Callable[[dict[str, Any]], int | None]
     attributes: Callable[[dict[str, Any]], dict[str, Any]] = lambda data: {}
@@ -102,9 +102,9 @@ class SnowSensor(SnowEntity, SensorEntity):
     @property
     def native_value(self) -> int | None:
         data = self.coordinator.data
-        return self.entity_description.value(data) if data["season"] else None
+        return self.entity_description.value(data) if data["current"] else None
 
     @property
     def extra_state_attributes(self) -> dict[str, Any]:
         data = self.coordinator.data
-        return self.entity_description.attributes(data) if data["season"] else {}
+        return self.entity_description.attributes(data) if data["current"] else {}

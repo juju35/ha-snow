@@ -5,6 +5,7 @@ from __future__ import annotations
 from typing import Any
 
 import pytest
+from freezegun.api import FrozenDateTimeFactory
 from pytest_homeassistant_custom_component.common import MockConfigEntry
 from pytest_homeassistant_custom_component.test_util.aiohttp import AiohttpClientMocker
 
@@ -60,6 +61,13 @@ MASSIFS = {"type": "FeatureCollection", "features": [massif(9, "Cime", 44.0), ma
 def auto_enable_custom_integrations(enable_custom_integrations):
     """Load custom_components/ in every test."""
     yield
+
+
+@pytest.fixture(autouse=True)
+def morning(freezer: FrozenDateTimeFactory) -> FrozenDateTimeFactory:
+    """The bulletin of the fixtures holds until 6 p.m."""
+    freezer.move_to("2026-12-23T08:00:00+00:00")
+    return freezer
 
 
 @pytest.fixture

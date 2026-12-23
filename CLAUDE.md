@@ -64,7 +64,9 @@ Standalone integration (no `## Supported integrations` section), one service: th
 (API « DPBRA » v1 of portail-api.meteofrance.fr), with a **free key** sent in the `apikey` header.
 - `liste-massifs`: the massifs with their code and altitudes (config flow only).
 - `massif/BRA?id-massif=N&format=xml`: the bulletin, once a day around 4 p.m. from November to spring. Out of season:
-  HTTP 404, or an XML that holds only a `<message>`.
+  HTTP 404, or an XML that holds only a `<message>`. A 404 from November to April is a missing bulletin (`current` False),
+  not the end of the season.
+- `EVOLURISQUE1/2`: what the risk of a zone becomes during the day.
 - 401: wrong key (reauthentication); 403: the key has no subscription to this API.
 Every attribute of the XML can be missing or empty. Its texts are in French. Tests use bulletins of the real shape
 (`tests/conftest.py`): no network in tests.

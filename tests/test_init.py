@@ -40,14 +40,36 @@ async def test_sensors(hass: HomeAssistant, service, entry) -> None:
     assert service.mock_calls[0][3]["apikey"] == "secret-key"
 
 
-@pytest.mark.parametrize("answer", [{"text": MESSAGE}, {"status": 404}])
-async def test_out_of_season(hass: HomeAssistant, aioclient_mock, entry, answer) -> None:
+@pytest.mark.parametrize(("answer", "month"), [({"text": MESSAGE}, "12"), ({"status": 404}, "07")])
+async def test_out_of_season(hass: HomeAssistant, aioclient_mock, entry, freezer, answer, month) -> None:
+    freezer.move_to(f"2026-{month}-15T08:00:00+00:00")
     aioclient_mock.get(BULLETIN_URL, **answer)
     await _setup(hass, entry)
     assert _state(hass, "avalanche_risk").state == "unknown"
     assert _state(hass, "avalanche_risk").attributes["season"] is False
     assert _state(hass, "fresh_snow").state == "unknown"
     assert entry.runtime_data.update_interval == timedelta(hours=12)
+
+
+async def test_nothing_in_winter_is_not_the_end_of_the_season(hass: HomeAssistant, service, entry) -> None:
+    await _setup(hass, entry)
+    service.clear_requests()
+    service.get(BULLETIN_URL, status=404)
+    await entry.runtime_data.async_refresh()
+    await hass.async_block_till_done()
+    risk = _state(hass, "avalanche_risk")
+    assert (risk.state, risk.attributes["season"], risk.attributes["current"]) == ("unknown", True, False)
+    assert entry.runtime_data.update_interval == timedelta(hours=1)
+
+
+async def test_an_expired_bulletin_says_nothing(hass: HomeAssistant, service, entry, freezer) -> None:
+    await _setup(hass, entry)
+    freezer.move_to("2026-12-30T08:00:00+00:00")
+    await entry.runtime_data.async_refresh()
+    await hass.async_block_till_done()
+    for key in ("avalanche_risk", "avalanche_risk_next_days", "fresh_snow", "continuous_snow_north_slopes"):
+        assert _state(hass, key).state == "unknown"
+    assert "altitude" not in _state(hass, "avalanche_risk").attributes
 
 
 async def test_an_old_risk_is_never_shown(hass: HomeAssistant, service, entry) -> None:

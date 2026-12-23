@@ -3,14 +3,17 @@
 from __future__ import annotations
 
 from dataclasses import dataclass
+from datetime import datetime
 from typing import Any
 
 from aiohttp import ClientError, ClientSession, ClientTimeout
 from homeassistant.util.json import json_loads
 
-from .bulletin import parse
+from .bulletin import expired, parse
 
 BASE = "https://public-api.meteofrance.fr/public/DPBRA/v1"
+# The bulletins stop in the spring and start again in November.
+OFF_SEASON = range(5, 11)
 TIMEOUT = ClientTimeout(total=30)
 
 
@@ -84,12 +87,16 @@ class BraApi:
         except (KeyError, TypeError, ValueError) as err:
             raise ApiError("unexpected answer") from err
 
-    async def async_bulletin(self, code: int) -> dict[str, Any]:
-        """The latest bulletin of a massif."""
+    async def async_bulletin(self, code: int, now: datetime) -> dict[str, Any]:
+        """The latest bulletin of a massif; `current` is False when there is none that holds now."""
         raw = await self._async_get("massif/BRA", {"id-massif": str(code), "format": "xml"})
         if raw is None:
-            return {"season": False, "message": ""}
+            # Nothing at this address: the end of the season, or, in winter, a bulletin that is missing.
+            return {"season": now.month not in OFF_SEASON, "current": False, "message": ""}
         try:
-            return parse(raw)
+            data = parse(raw)
         except ValueError as err:
             raise ApiError(str(err)) from err
+        if data["current"] and expired(data, now):
+            return {"season": True, "current": False, "message": ""}
+        return data
