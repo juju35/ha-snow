@@ -1,0 +1,54 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Neige et avalanches",
+        "description": "Les bulletins demandent une clé gratuite : sur {url}, créez un compte, abonnez-vous à « Données Publiques BRA », puis générez une clé API.",
+        "data": {
+          "api_key": "Clé API"
+        }
+      },
+      "reauth_confirm": {
+        "description": "Les bulletins demandent une clé gratuite : sur {url}, créez un compte, abonnez-vous à « Données Publiques BRA », puis générez une clé API.",
+        "data": {
+          "api_key": "Clé API"
+        },
+        "title": "Nouvelle clé"
+      },
+      "massif": {
+        "title": "Massif à suivre",
+        "data": {
+          "massif": "Massif"
+        }
+      }
+    },
+    "error": {
+      "not_subscribed": "Cette clé n'est pas abonnée à « Données Publiques BRA ».",
+      "invalid_auth": "Cette clé n'est pas valide.",
+      "cannot_connect": "Le service ne répond pas, réessayez plus tard."
+    },
+    "abort": {
+      "already_configured": "Déjà configuré",
+      "reauth_successful": "La clé a été remplacée."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "risk": {
+        "name": "Risque d'avalanche"
+      },
+      "risk_next": {
+        "name": "Risque d'avalanche, jours suivants"
+      },
+      "fresh_snow": {
+        "name": "Neige fraîche"
+      },
+      "snow_line_north": {
+        "name": "Neige continue, versant nord"
+      },
+      "snow_line_south": {
+        "name": "Neige continue, versant sud"
+      }
+    }
+  }
+}

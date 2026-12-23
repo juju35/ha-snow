@@ -1,0 +1,54 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Nieve y aludes",
+        "description": "Los boletines necesitan una clave gratuita: en {url}, cree una cuenta, suscríbase a « Données Publiques BRA » y genere una clave API.",
+        "data": {
+          "api_key": "Clave API"
+        }
+      },
+      "reauth_confirm": {
+        "description": "Los boletines necesitan una clave gratuita: en {url}, cree una cuenta, suscríbase a « Données Publiques BRA » y genere una clave API.",
+        "data": {
+          "api_key": "Clave API"
+        },
+        "title": "Nueva clave"
+      },
+      "massif": {
+        "title": "Macizo que seguir",
+        "data": {
+          "massif": "Macizo"
+        }
+      }
+    },
+    "error": {
+      "not_subscribed": "Esta clave no está suscrita a « Données Publiques BRA ».",
+      "invalid_auth": "Esta clave no es válida.",
+      "cannot_connect": "El servicio no responde, inténtelo más tarde."
+    },
+    "abort": {
+      "already_configured": "Ya configurado",
+      "reauth_successful": "La clave se ha sustituido."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "risk": {
+        "name": "Riesgo de aludes"
+      },
+      "risk_next": {
+        "name": "Riesgo de aludes, próximos días"
+      },
+      "fresh_snow": {
+        "name": "Nieve reciente"
+      },
+      "snow_line_north": {
+        "name": "Nieve continua, vertiente norte"
+      },
+      "snow_line_south": {
+        "name": "Nieve continua, vertiente sur"
+      }
+    }
+  }
+}

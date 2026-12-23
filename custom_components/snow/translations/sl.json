@@ -1,0 +1,54 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Sneg in plazovi",
+        "description": "Bilteni zahtevajo brezplačen ključ: na {url} ustvarite račun, naročite se na « Données Publiques BRA » in ustvarite ključ API.",
+        "data": {
+          "api_key": "Ključ API"
+        }
+      },
+      "reauth_confirm": {
+        "description": "Bilteni zahtevajo brezplačen ključ: na {url} ustvarite račun, naročite se na « Données Publiques BRA » in ustvarite ključ API.",
+        "data": {
+          "api_key": "Ključ API"
+        },
+        "title": "Nov ključ"
+      },
+      "massif": {
+        "title": "Spremljan masiv",
+        "data": {
+          "massif": "Masiv"
+        }
+      }
+    },
+    "error": {
+      "not_subscribed": "Ta ključ ni naročen na « Données Publiques BRA ».",
+      "invalid_auth": "Ta ključ ni veljaven.",
+      "cannot_connect": "Storitev se ne odziva, poskusite pozneje."
+    },
+    "abort": {
+      "already_configured": "Že nastavljeno",
+      "reauth_successful": "Ključ je zamenjan."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "risk": {
+        "name": "Nevarnost plazov"
+      },
+      "risk_next": {
+        "name": "Nevarnost plazov, naslednji dnevi"
+      },
+      "fresh_snow": {
+        "name": "Nov sneg"
+      },
+      "snow_line_north": {
+        "name": "Sklenjen sneg, severna pobočja"
+      },
+      "snow_line_south": {
+        "name": "Sklenjen sneg, južna pobočja"
+      }
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Śnieg i lawiny",
+        "description": "Biuletyny wymagają bezpłatnego klucza: na {url} załóż konto, zasubskrybuj « Données Publiques BRA » i wygeneruj klucz API.",
+        "data": {
+          "api_key": "Klucz API"
+        }
+      },
+      "reauth_confirm": {
+        "description": "Biuletyny wymagają bezpłatnego klucza: na {url} załóż konto, zasubskrybuj « Données Publiques BRA » i wygeneruj klucz API.",
+        "data": {
+          "api_key": "Klucz API"
+        },
+        "title": "Nowy klucz"
+      },
+      "massif": {
+        "title": "Śledzony masyw",
+        "data": {
+          "massif": "Masyw"
+        }
+      }
+    },
+    "error": {
+      "not_subscribed": "Ten klucz nie ma subskrypcji « Données Publiques BRA ».",
+      "invalid_auth": "Ten klucz jest nieprawidłowy.",
+      "cannot_connect": "Usługa nie odpowiada, spróbuj później."
+    },
+    "abort": {
+      "already_configured": "Już skonfigurowano",
+      "reauth_successful": "Klucz został zastąpiony."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "risk": {
+        "name": "Zagrożenie lawinowe"
+      },
+      "risk_next": {
+        "name": "Zagrożenie lawinowe, kolejne dni"
+      },
+      "fresh_snow": {
+        "name": "Świeży śnieg"
+      },
+      "snow_line_north": {
+        "name": "Ciągła pokrywa, stok północny"
+      },
+      "snow_line_south": {
+        "name": "Ciągła pokrywa, stok południowy"
+      }
+    }
+  }
+}

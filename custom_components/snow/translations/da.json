@@ -1,0 +1,54 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Sne og laviner",
+        "description": "Bulletinerne kræver en gratis nøgle: opret en konto på {url}, abonner på « Données Publiques BRA », og lav en API-nøgle.",
+        "data": {
+          "api_key": "API-nøgle"
+        }
+      },
+      "reauth_confirm": {
+        "description": "Bulletinerne kræver en gratis nøgle: opret en konto på {url}, abonner på « Données Publiques BRA », og lav en API-nøgle.",
+        "data": {
+          "api_key": "API-nøgle"
+        },
+        "title": "Ny nøgle"
+      },
+      "massif": {
+        "title": "Massiv at følge",
+        "data": {
+          "massif": "Massiv"
+        }
+      }
+    },
+    "error": {
+      "not_subscribed": "Nøglen abonnerer ikke på « Données Publiques BRA ».",
+      "invalid_auth": "Nøglen er ikke gyldig.",
+      "cannot_connect": "Tjenesten svarer ikke, prøv igen senere."
+    },
+    "abort": {
+      "already_configured": "Allerede konfigureret",
+      "reauth_successful": "Nøglen er udskiftet."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "risk": {
+        "name": "Lavinefare"
+      },
+      "risk_next": {
+        "name": "Lavinefare, næste dage"
+      },
+      "fresh_snow": {
+        "name": "Nysne"
+      },
+      "snow_line_north": {
+        "name": "Sammenhængende sne, nordsider"
+      },
+      "snow_line_south": {
+        "name": "Sammenhængende sne, sydsider"
+      }
+    }
+  }
+}

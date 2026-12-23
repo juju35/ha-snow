@@ -1,0 +1,15 @@
+{
+  "domain": "snow",
+  "name": "Snow",
+  "after_dependencies": ["frontend", "lovelace"],
+  "categories": ["weather_alerts.public_warnings"],
+  "codeowners": ["@juju35"],
+  "config_flow": true,
+  "dependencies": ["http"],
+  "documentation": "https://github.com/juju35/ha-snow",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/juju35/ha-snow/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}

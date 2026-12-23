@@ -1,0 +1,54 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Sniegs un lavīnas",
+        "description": "Biļeteniem vajag bezmaksas atslēgu: vietnē {url} izveidojiet kontu, abonējiet « Données Publiques BRA » un izveidojiet API atslēgu.",
+        "data": {
+          "api_key": "API atslēga"
+        }
+      },
+      "reauth_confirm": {
+        "description": "Biļeteniem vajag bezmaksas atslēgu: vietnē {url} izveidojiet kontu, abonējiet « Données Publiques BRA » un izveidojiet API atslēgu.",
+        "data": {
+          "api_key": "API atslēga"
+        },
+        "title": "Jauna atslēga"
+      },
+      "massif": {
+        "title": "Sekojamais masīvs",
+        "data": {
+          "massif": "Masīvs"
+        }
+      }
+    },
+    "error": {
+      "not_subscribed": "Šī atslēga nav abonējusi « Données Publiques BRA ».",
+      "invalid_auth": "Šī atslēga nav derīga.",
+      "cannot_connect": "Pakalpojums neatbild, mēģiniet vēlāk."
+    },
+    "abort": {
+      "already_configured": "Jau iestatīts",
+      "reauth_successful": "Atslēga ir nomainīta."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "risk": {
+        "name": "Lavīnu bīstamība"
+      },
+      "risk_next": {
+        "name": "Lavīnu bīstamība, nākamās dienas"
+      },
+      "fresh_snow": {
+        "name": "Svaigs sniegs"
+      },
+      "snow_line_north": {
+        "name": "Vienlaidu sniegs, ziemeļu nogāzes"
+      },
+      "snow_line_south": {
+        "name": "Vienlaidu sniegs, dienvidu nogāzes"
+      }
+    }
+  }
+}

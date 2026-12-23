@@ -1,0 +1,54 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Sneh a lavíny",
+        "description": "Bulletiny vyžadujú bezplatný kľúč: na {url} si vytvorte účet, prihláste sa na « Données Publiques BRA » a vygenerujte kľúč API.",
+        "data": {
+          "api_key": "Kľúč API"
+        }
+      },
+      "reauth_confirm": {
+        "description": "Bulletiny vyžadujú bezplatný kľúč: na {url} si vytvorte účet, prihláste sa na « Données Publiques BRA » a vygenerujte kľúč API.",
+        "data": {
+          "api_key": "Kľúč API"
+        },
+        "title": "Nový kľúč"
+      },
+      "massif": {
+        "title": "Sledovaný masív",
+        "data": {
+          "massif": "Masív"
+        }
+      }
+    },
+    "error": {
+      "not_subscribed": "Tento kľúč nemá predplatené « Données Publiques BRA ».",
+      "invalid_auth": "Tento kľúč nie je platný.",
+      "cannot_connect": "Služba neodpovedá, skúste to neskôr."
+    },
+    "abort": {
+      "already_configured": "Už nastavené",
+      "reauth_successful": "Kľúč bol nahradený."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "risk": {
+        "name": "Lavínové nebezpečenstvo"
+      },
+      "risk_next": {
+        "name": "Lavínové nebezpečenstvo, ďalšie dni"
+      },
+      "fresh_snow": {
+        "name": "Nový sneh"
+      },
+      "snow_line_north": {
+        "name": "Súvislý sneh, severné svahy"
+      },
+      "snow_line_south": {
+        "name": "Súvislý sneh, južné svahy"
+      }
+    }
+  }
+}

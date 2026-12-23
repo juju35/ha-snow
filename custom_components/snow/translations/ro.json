@@ -1,0 +1,54 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Zăpadă și avalanșe",
+        "description": "Buletinele cer o cheie gratuită: pe {url}, creați un cont, abonați-vă la « Données Publiques BRA », apoi generați o cheie API.",
+        "data": {
+          "api_key": "Cheie API"
+        }
+      },
+      "reauth_confirm": {
+        "description": "Buletinele cer o cheie gratuită: pe {url}, creați un cont, abonați-vă la « Données Publiques BRA », apoi generați o cheie API.",
+        "data": {
+          "api_key": "Cheie API"
+        },
+        "title": "Cheie nouă"
+      },
+      "massif": {
+        "title": "Masiv de urmărit",
+        "data": {
+          "massif": "Masiv"
+        }
+      }
+    },
+    "error": {
+      "not_subscribed": "Această cheie nu este abonată la « Données Publiques BRA ».",
+      "invalid_auth": "Această cheie nu este validă.",
+      "cannot_connect": "Serviciul nu răspunde, încercați mai târziu."
+    },
+    "abort": {
+      "already_configured": "Deja configurat",
+      "reauth_successful": "Cheia a fost înlocuită."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "risk": {
+        "name": "Risc de avalanșă"
+      },
+      "risk_next": {
+        "name": "Risc de avalanșă, zilele următoare"
+      },
+      "fresh_snow": {
+        "name": "Zăpadă proaspătă"
+      },
+      "snow_line_north": {
+        "name": "Zăpadă continuă, versant nordic"
+      },
+      "snow_line_south": {
+        "name": "Zăpadă continuă, versant sudic"
+      }
+    }
+  }
+}

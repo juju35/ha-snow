@@ -1,0 +1,21 @@
+{
+  "entity": {
+    "sensor": {
+      "risk": {
+        "default": "mdi:image-filter-hdr"
+      },
+      "risk_next": {
+        "default": "mdi:image-filter-hdr-outline"
+      },
+      "fresh_snow": {
+        "default": "mdi:snowflake"
+      },
+      "snow_line_north": {
+        "default": "mdi:elevation-rise"
+      },
+      "snow_line_south": {
+        "default": "mdi:elevation-rise"
+      }
+    }
+  }
+}
