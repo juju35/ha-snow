@@ -1,0 +1,54 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Neve e valanghe",
+        "description": "I bollettini richiedono una chiave gratuita: su {url}, crea un account, abbonati a « Données Publiques BRA », poi genera una chiave API.",
+        "data": {
+          "api_key": "Chiave API"
+        }
+      },
+      "reauth_confirm": {
+        "description": "I bollettini richiedono una chiave gratuita: su {url}, crea un account, abbonati a « Données Publiques BRA », poi genera una chiave API.",
+        "data": {
+          "api_key": "Chiave API"
+        },
+        "title": "Nuova chiave"
+      },
+      "massif": {
+        "title": "Massiccio da seguire",
+        "data": {
+          "massif": "Massiccio"
+        }
+      }
+    },
+    "error": {
+      "not_subscribed": "Questa chiave non è abbonata a « Données Publiques BRA ».",
+      "invalid_auth": "Questa chiave non è valida.",
+      "cannot_connect": "Il servizio non risponde, riprova più tardi."
+    },
+    "abort": {
+      "already_configured": "Già configurato",
+      "reauth_successful": "La chiave è stata sostituita."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "risk": {
+        "name": "Pericolo valanghe"
+      },
+      "risk_next": {
+        "name": "Pericolo valanghe, prossimi giorni"
+      },
+      "fresh_snow": {
+        "name": "Neve fresca"
+      },
+      "snow_line_north": {
+        "name": "Neve continua, versante nord"
+      },
+      "snow_line_south": {
+        "name": "Neve continua, versante sud"
+      }
+    }
+  }
+}

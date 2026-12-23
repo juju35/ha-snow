@@ -1,0 +1,54 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Neve e avalanches",
+        "description": "Os boletins precisam de uma chave gratuita: em {url}, crie uma conta, subscreva « Données Publiques BRA » e gere uma chave API.",
+        "data": {
+          "api_key": "Chave API"
+        }
+      },
+      "reauth_confirm": {
+        "description": "Os boletins precisam de uma chave gratuita: em {url}, crie uma conta, subscreva « Données Publiques BRA » e gere uma chave API.",
+        "data": {
+          "api_key": "Chave API"
+        },
+        "title": "Nova chave"
+      },
+      "massif": {
+        "title": "Maciço a seguir",
+        "data": {
+          "massif": "Maciço"
+        }
+      }
+    },
+    "error": {
+      "not_subscribed": "Esta chave não subscreve « Données Publiques BRA ».",
+      "invalid_auth": "Esta chave não é válida.",
+      "cannot_connect": "O serviço não responde, tente mais tarde."
+    },
+    "abort": {
+      "already_configured": "Já configurado",
+      "reauth_successful": "A chave foi substituída."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "risk": {
+        "name": "Risco de avalanche"
+      },
+      "risk_next": {
+        "name": "Risco de avalanche, próximos dias"
+      },
+      "fresh_snow": {
+        "name": "Neve fresca"
+      },
+      "snow_line_north": {
+        "name": "Neve contínua, vertente norte"
+      },
+      "snow_line_south": {
+        "name": "Neve contínua, vertente sul"
+      }
+    }
+  }
+}

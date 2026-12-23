@@ -1,0 +1,54 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Сніг і лавини",
+        "description": "Для бюлетенів потрібен безкоштовний ключ: на {url} створіть обліковий запис, підпишіться на « Données Publiques BRA » і створіть ключ API.",
+        "data": {
+          "api_key": "Ключ API"
+        }
+      },
+      "reauth_confirm": {
+        "description": "Для бюлетенів потрібен безкоштовний ключ: на {url} створіть обліковий запис, підпишіться на « Données Publiques BRA » і створіть ключ API.",
+        "data": {
+          "api_key": "Ключ API"
+        },
+        "title": "Новий ключ"
+      },
+      "massif": {
+        "title": "Масив для стеження",
+        "data": {
+          "massif": "Масив"
+        }
+      }
+    },
+    "error": {
+      "not_subscribed": "Цей ключ не підписаний на « Données Publiques BRA ».",
+      "invalid_auth": "Цей ключ недійсний.",
+      "cannot_connect": "Служба не відповідає, спробуйте пізніше."
+    },
+    "abort": {
+      "already_configured": "Вже налаштовано",
+      "reauth_successful": "Ключ замінено."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "risk": {
+        "name": "Лавинна небезпека"
+      },
+      "risk_next": {
+        "name": "Лавинна небезпека, наступні дні"
+      },
+      "fresh_snow": {
+        "name": "Свіжий сніг"
+      },
+      "snow_line_north": {
+        "name": "Суцільний сніг, північний схил"
+      },
+      "snow_line_south": {
+        "name": "Суцільний сніг, південний схил"
+      }
+    }
+  }
+}

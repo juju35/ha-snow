@@ -1,0 +1,54 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Snö och laviner",
+        "description": "Bulletinerna kräver en gratis nyckel: skapa ett konto på {url}, prenumerera på « Données Publiques BRA » och skapa en API-nyckel.",
+        "data": {
+          "api_key": "API-nyckel"
+        }
+      },
+      "reauth_confirm": {
+        "description": "Bulletinerna kräver en gratis nyckel: skapa ett konto på {url}, prenumerera på « Données Publiques BRA » och skapa en API-nyckel.",
+        "data": {
+          "api_key": "API-nyckel"
+        },
+        "title": "Ny nyckel"
+      },
+      "massif": {
+        "title": "Massiv att följa",
+        "data": {
+          "massif": "Massiv"
+        }
+      }
+    },
+    "error": {
+      "not_subscribed": "Nyckeln prenumererar inte på « Données Publiques BRA ».",
+      "invalid_auth": "Nyckeln är inte giltig.",
+      "cannot_connect": "Tjänsten svarar inte, försök igen senare."
+    },
+    "abort": {
+      "already_configured": "Redan konfigurerad",
+      "reauth_successful": "Nyckeln har bytts ut."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "risk": {
+        "name": "Lavinfara"
+      },
+      "risk_next": {
+        "name": "Lavinfara, kommande dagar"
+      },
+      "fresh_snow": {
+        "name": "Nysnö"
+      },
+      "snow_line_north": {
+        "name": "Sammanhängande snö, nordsluttningar"
+      },
+      "snow_line_south": {
+        "name": "Sammanhängande snö, sydsluttningar"
+      }
+    }
+  }
+}

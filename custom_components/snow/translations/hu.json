@@ -1,0 +1,54 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Hó és lavina",
+        "description": "A jelentésekhez ingyenes kulcs kell: a {url} oldalon hozzon létre fiókot, iratkozzon fel a « Données Publiques BRA » szolgáltatásra, majd készítsen API-kulcsot.",
+        "data": {
+          "api_key": "API-kulcs"
+        }
+      },
+      "reauth_confirm": {
+        "description": "A jelentésekhez ingyenes kulcs kell: a {url} oldalon hozzon létre fiókot, iratkozzon fel a « Données Publiques BRA » szolgáltatásra, majd készítsen API-kulcsot.",
+        "data": {
+          "api_key": "API-kulcs"
+        },
+        "title": "Új kulcs"
+      },
+      "massif": {
+        "title": "Követett hegység",
+        "data": {
+          "massif": "Hegység"
+        }
+      }
+    },
+    "error": {
+      "not_subscribed": "Ez a kulcs nincs feliratkozva a « Données Publiques BRA » szolgáltatásra.",
+      "invalid_auth": "Ez a kulcs nem érvényes.",
+      "cannot_connect": "A szolgáltatás nem válaszol, próbálja később."
+    },
+    "abort": {
+      "already_configured": "Már be van állítva",
+      "reauth_successful": "A kulcs lecserélve."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "risk": {
+        "name": "Lavinaveszély"
+      },
+      "risk_next": {
+        "name": "Lavinaveszély, következő napok"
+      },
+      "fresh_snow": {
+        "name": "Friss hó"
+      },
+      "snow_line_north": {
+        "name": "Összefüggő hó, északi oldal"
+      },
+      "snow_line_south": {
+        "name": "Összefüggő hó, déli oldal"
+      }
+    }
+  }
+}

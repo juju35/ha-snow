@@ -1,0 +1,54 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Сняг и лавини",
+        "description": "Бюлетините изискват безплатен ключ: на {url} създайте профил, абонирайте се за « Données Publiques BRA » и генерирайте API ключ.",
+        "data": {
+          "api_key": "API ключ"
+        }
+      },
+      "reauth_confirm": {
+        "description": "Бюлетините изискват безплатен ключ: на {url} създайте профил, абонирайте се за « Données Publiques BRA » и генерирайте API ключ.",
+        "data": {
+          "api_key": "API ключ"
+        },
+        "title": "Нов ключ"
+      },
+      "massif": {
+        "title": "Следен масив",
+        "data": {
+          "massif": "Масив"
+        }
+      }
+    },
+    "error": {
+      "not_subscribed": "Този ключ не е абониран за « Données Publiques BRA ».",
+      "invalid_auth": "Този ключ не е валиден.",
+      "cannot_connect": "Услугата не отговаря, опитайте по-късно."
+    },
+    "abort": {
+      "already_configured": "Вече е настроено",
+      "reauth_successful": "Ключът е сменен."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "risk": {
+        "name": "Лавинна опасност"
+      },
+      "risk_next": {
+        "name": "Лавинна опасност, следващи дни"
+      },
+      "fresh_snow": {
+        "name": "Нов сняг"
+      },
+      "snow_line_north": {
+        "name": "Непрекъснат сняг, северен склон"
+      },
+      "snow_line_south": {
+        "name": "Непрекъснат сняг, южен склон"
+      }
+    }
+  }
+}

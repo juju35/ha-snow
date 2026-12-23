@@ -1,0 +1,54 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Sneeuw en lawines",
+        "description": "De bulletins vragen een gratis sleutel: maak op {url} een account, abonneer op « Données Publiques BRA » en maak een API-sleutel.",
+        "data": {
+          "api_key": "API-sleutel"
+        }
+      },
+      "reauth_confirm": {
+        "description": "De bulletins vragen een gratis sleutel: maak op {url} een account, abonneer op « Données Publiques BRA » en maak een API-sleutel.",
+        "data": {
+          "api_key": "API-sleutel"
+        },
+        "title": "Nieuwe sleutel"
+      },
+      "massif": {
+        "title": "Te volgen massief",
+        "data": {
+          "massif": "Massief"
+        }
+      }
+    },
+    "error": {
+      "not_subscribed": "Deze sleutel is niet geabonneerd op « Données Publiques BRA ».",
+      "invalid_auth": "Deze sleutel is niet geldig.",
+      "cannot_connect": "De dienst antwoordt niet, probeer het later opnieuw."
+    },
+    "abort": {
+      "already_configured": "Al ingesteld",
+      "reauth_successful": "De sleutel is vervangen."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "risk": {
+        "name": "Lawinegevaar"
+      },
+      "risk_next": {
+        "name": "Lawinegevaar, volgende dagen"
+      },
+      "fresh_snow": {
+        "name": "Verse sneeuw"
+      },
+      "snow_line_north": {
+        "name": "Aaneengesloten sneeuw, noordhelling"
+      },
+      "snow_line_south": {
+        "name": "Aaneengesloten sneeuw, zuidhelling"
+      }
+    }
+  }
+}

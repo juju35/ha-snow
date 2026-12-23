@@ -1,0 +1,54 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Schnee und Lawinen",
+        "description": "Die Berichte brauchen einen kostenlosen Schlüssel: auf {url} ein Konto anlegen, « Données Publiques BRA » abonnieren und einen API-Schlüssel erzeugen.",
+        "data": {
+          "api_key": "API-Schlüssel"
+        }
+      },
+      "reauth_confirm": {
+        "description": "Die Berichte brauchen einen kostenlosen Schlüssel: auf {url} ein Konto anlegen, « Données Publiques BRA » abonnieren und einen API-Schlüssel erzeugen.",
+        "data": {
+          "api_key": "API-Schlüssel"
+        },
+        "title": "Neuer Schlüssel"
+      },
+      "massif": {
+        "title": "Zu verfolgendes Massiv",
+        "data": {
+          "massif": "Massiv"
+        }
+      }
+    },
+    "error": {
+      "not_subscribed": "Dieser Schlüssel hat « Données Publiques BRA » nicht abonniert.",
+      "invalid_auth": "Dieser Schlüssel ist ungültig.",
+      "cannot_connect": "Der Dienst antwortet nicht, versuchen Sie es später."
+    },
+    "abort": {
+      "already_configured": "Bereits eingerichtet",
+      "reauth_successful": "Der Schlüssel wurde ersetzt."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "risk": {
+        "name": "Lawinengefahr"
+      },
+      "risk_next": {
+        "name": "Lawinengefahr, nächste Tage"
+      },
+      "fresh_snow": {
+        "name": "Neuschnee"
+      },
+      "snow_line_north": {
+        "name": "Geschlossene Schneedecke, Nordhang"
+      },
+      "snow_line_south": {
+        "name": "Geschlossene Schneedecke, Südhang"
+      }
+    }
+  }
+}

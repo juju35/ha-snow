@@ -1,0 +1,54 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Snow and avalanches",
+        "description": "The bulletins need a free key: on {url}, create an account, subscribe to « Données Publiques BRA », then generate an API key.",
+        "data": {
+          "api_key": "API key"
+        }
+      },
+      "reauth_confirm": {
+        "description": "The bulletins need a free key: on {url}, create an account, subscribe to « Données Publiques BRA », then generate an API key.",
+        "data": {
+          "api_key": "API key"
+        },
+        "title": "New key"
+      },
+      "massif": {
+        "title": "Massif to follow",
+        "data": {
+          "massif": "Massif"
+        }
+      }
+    },
+    "error": {
+      "not_subscribed": "This key is not subscribed to « Données Publiques BRA ».",
+      "invalid_auth": "This key is not valid.",
+      "cannot_connect": "The service does not answer, try again later."
+    },
+    "abort": {
+      "already_configured": "Already configured",
+      "reauth_successful": "The key has been replaced."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "risk": {
+        "name": "Avalanche risk"
+      },
+      "risk_next": {
+        "name": "Avalanche risk, next days"
+      },
+      "fresh_snow": {
+        "name": "Fresh snow"
+      },
+      "snow_line_north": {
+        "name": "Continuous snow, north slopes"
+      },
+      "snow_line_south": {
+        "name": "Continuous snow, south slopes"
+      }
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Sneg i lavine",
+        "description": "Bilteni traže besplatan ključ: na {url} otvorite nalog, pretplatite se na javne podatke o lavinama, pa napravite ključ.",
+        "data": {
+          "api_key": "Ključ"
+        }
+      },
+      "reauth_confirm": {
+        "description": "Bilteni traže besplatan ključ: na {url} otvorite nalog, pretplatite se na javne podatke o lavinama, pa napravite ključ.",
+        "data": {
+          "api_key": "Ključ"
+        },
+        "title": "Nov ključ"
+      },
+      "massif": {
+        "title": "Masiv koji se prati",
+        "data": {
+          "massif": "Masiv"
+        }
+      }
+    },
+    "error": {
+      "not_subscribed": "Ovaj ključ nije pretplaćen na javne podatke o lavinama.",
+      "invalid_auth": "Ovaj ključ nije ispravan.",
+      "cannot_connect": "Servis ne odgovara, pokušajte kasnije."
+    },
+    "abort": {
+      "already_configured": "Već podešeno",
+      "reauth_successful": "Ključ je zamenjen."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "risk": {
+        "name": "Opasnost od lavina"
+      },
+      "risk_next": {
+        "name": "Opasnost od lavina, naredni dani"
+      },
+      "fresh_snow": {
+        "name": "Nov sneg"
+      },
+      "snow_line_north": {
+        "name": "Neprekidan sneg, severna strana"
+      },
+      "snow_line_south": {
+        "name": "Neprekidan sneg, južna strana"
+      }
+    }
+  }
+}
