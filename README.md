@@ -12,6 +12,9 @@
 
 <p align="center"><img src="https://raw.githubusercontent.com/juju35/ha-snow/main/custom_components/snow/brand/icon.png" alt="Snow" width="120"></p>
 
+<p align="center">💛 <b>Free and open source.</b> Support my work with a coffee or a <a href="https://github.com/juju35/ha-snow">star on GitHub ⭐</a><br>
+<a href="https://buymeacoffee.com/julienstep9"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" height="36"></a></p>
+
 <p align="center">
   <a href="https://meteofrance.com"><img src="https://raw.githubusercontent.com/juju35/ha-snow/main/images/meteo_france.png" alt="Météo-France" height="48"></a>
 </p>
