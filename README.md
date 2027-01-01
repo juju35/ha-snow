@@ -151,6 +151,7 @@ type: custom:snow-mini-card
 | `device` | both | string | the first massif | The massif to show |
 | `title` | both | string | `Snow`, translated | Title of the header |
 | `illustration_theme` | both | string | `auto` | `auto` (night with a dark theme), `day` or `night` |
+| `animations` | both | boolean | `true` | The animations and the transitions: `false` stops everything that moves in this card, as the reduced motion setting of the system does for all of them |
 
 "Both": the mini card uses the option in its opened view, and its visual editor offers it too.
 
